@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "dev.aa1k.anabiosis.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AbstractFurnaceAccessor",
+		"BaseSpawnerMixin",
+		"BrewingStandAccessor",
+		"ChunkMapMixin",
+		"HopperBlockEntityMixin",
+		"MobMixin",
+		"NaturalSpawnerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "anabiosis",
+	"version": "${version}",
+	"name": "Anabiosis",
+	"description": "Chunks come back to life: crops and plants catch up on the growth they missed while the chunk was unloaded. No chunk loaders, no idle ticking - elapsed time is settled statistically the moment the chunk wakes up.",
+	"authors": [
+		"Aa1k"
+	],
+	"license": "MIT",
+	"icon": "assets/anabiosis/icon.png",
+	"contact": {
+		"homepage": "https://github.com/1Aa1k/anabiosis",
+		"sources": "https://github.com/1Aa1k/anabiosis",
+		"issues": "https://github.com/1Aa1k/anabiosis/issues"
+	},
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.aa1k.anabiosis.Anabiosis"
+		]
+	},
+	"mixins": [
+		"anabiosis.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"fabric-api": "*",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	}
+}
